@@ -524,7 +524,7 @@ h2,.s10 h2{perspective:900px}
     <div class="nums3">
       <div class="glass r" style="--d0:.5s"><span class="big sq"><span data-count="2935000" data-delay=".6">0</span></span><p>&#233;tudiants en France</p></div>
       <div class="glass r" style="--d0:.7s"><span class="big sq"><span data-count="190000" data-delay=".8">0</span></span><p>dans la M&#233;tropole de Lyon</p></div>
-      <div class="glass hl r" data-info="svc" style="--d0:.9s"><span class="big sq"><span data-count="84" data-delay="1">0</span>&nbsp;%</span><p>de nos 51 r&#233;pondants veulent une appli qui regroupe tout</p></div>
+      <div class="glass hl r" data-info="svc" style="--d0:.9s"><span class="big sq"><span data-count="84" data-delay="1">0</span>&nbsp;%</span><p>de nos 210 r&#233;pondants veulent une appli qui regroupe tout</p></div>
     </div>
     <div class="enj">
       <div class="glass r" style="--d0:1.2s"><span class="n">1</span><span><b>Remplir l'appli vite</b><span>Lyon d'abord, un ambassadeur par fili&#232;re.</span></span></div>
@@ -532,7 +532,7 @@ h2,.s10 h2{perspective:900px}
       <div class="glass r" style="--d0:1.6s"><span class="n">3</span><span><b>Garder la confiance</b><span>Pas de banni&#232;res, comptes v&#233;rifi&#233;s, donn&#233;es prot&#233;g&#233;es.</span></span></div>
     </div>
   </div>
-  <p class="src r" style="--d0:1.8s">Questionnaire Stud'Link, 51 r&#233;ponses, novembre 2026 ; OVE, Rep&#232;res 2023 ; M&#233;tropole de Lyon, 2025.</p>
+  <p class="src r" style="--d0:1.8s">Questionnaire Stud'Link, 210 r&#233;ponses, novembre 2026 ; OVE, Rep&#232;res 2023 ; M&#233;tropole de Lyon, 2025.</p>
 </section>
 
 <!-- 7 -->
@@ -752,7 +752,7 @@ addEventListener('touchend',function(e){if(x0===null||open){x0=null;return}var d
 var P=[].slice.call(document.querySelectorAll('#demo .pg')),pi=0,T=[].slice.call(document.querySelectorAll('#tl div')),ti=0;
 setInterval(function(){if(cur!==11)return;T.forEach(function(t,j){t.classList.toggle('hot',j===ti)});ti=(ti+1)%T.length},700);
 setInterval(function(){if(cur!==11)return;var a=P[pi];pi=(pi+1)%P.length;var b=P[pi];a.classList.add('out');b.classList.remove('off','out');setTimeout(function(){a.classList.remove('out');a.classList.add('off')},650)},3200);
-/* panneaux de d\u00e9tails : chiffres repris du rapport (enqu\u00eate r\u00e9elle = 51 r\u00e9ponses ; le reste = sources cit\u00e9es ou hypoth\u00e8ses \u00e9tiquet\u00e9es) */
+/* panneaux de d\u00e9tails : chiffres repris du rapport (enqu\u00eate r\u00e9elle = 210 r\u00e9ponses ; le reste = sources cit\u00e9es ou hypoth\u00e8ses \u00e9tiquet\u00e9es) */
 function BR(rows,max){return '<div class="pbars">'+rows.map(function(r){return '<div class="pr'+(r[3]?' me':'')+'"><span>'+r[0]+'</span><i><s style="--v:'+Math.max(2,r[1]/max*100).toFixed(1)+'%"></s></i><b>'+r[2]+'</b></div>'}).join('')+'</div>'}
 function TI(rows,c){return '<div class="ptiles" style="--c:'+(c||rows.length)+'">'+rows.map(function(r){return '<div'+(r[2]?' class="hl"':'')+'><b>'+r[0]+'</b><span>'+r[1]+'</span></div>'}).join('')+'</div>'}
 function TB(head,rows,cls){return '<table class="ptab'+(cls?' '+cls:'')+'">'+(head?'<tr>'+head.map(function(h){return '<th>'+h+'</th>'}).join('')+'</tr>':'')+rows.map(function(r){return '<tr'+(r.tot?' class="tot"':'')+'>'+r.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
